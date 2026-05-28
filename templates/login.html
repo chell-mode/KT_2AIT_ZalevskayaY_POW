@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Вход{% endblock %}
+
+{% block content %}
+<div class="card" style="max-width: 500px; margin: 2rem auto;">
+    <div class="card-header" style="text-align: center; font-size: 1.3rem;">
+        🔐 Вход в систему
+    </div>
+    <div class="card-body">
+        <form method="POST">
+            <div class="mb-3">
+                <label for="username" class="form-label">👤 Имя пользователя</label>
+                <input type="text" class="form-control" id="username" name="username" required 
+                       placeholder="Введите ваше имя">
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">🔑 Пароль</label>
+                <input type="password" class="form-control" id="password" name="password" required
+                       placeholder="Введите пароль">
+            </div>
+            <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <a href="{{ url_for('register') }}" class="btn btn-link">Нет аккаунта? Создать</a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

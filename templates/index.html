@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Добро пожаловать!{% endblock %}
+
+{% block content %}
+<div class="jumbotron">
+    <h1 class="display-4">🌸 Личный дневник заметок</h1>
+    <p class="lead">Сохраняйте свои мысли, идеи и моменты в уютном защищённом месте</p>
+    <hr class="my-4">
+    <p style="color: var(--text-medium); margin-bottom: 2rem;">
+        Создавайте заметки, храните воспоминания, организуйте свои мысли
+    </p>
+    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+        <a class="btn btn-primary btn-lg" href="{{ url_for('login') }}">
+            🔐 Войти
+        </a>
+        <a class="btn btn-success btn-lg" href="{{ url_for('register') }}">
+            ✨ Создать аккаунт
+        </a>
+    </div>
+</div>
+
+<div style="margin-top: 3rem; text-align: center;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+        <div class="card">
+            <div class="card-body">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🔒</div>
+                <h3 style="color: var(--coral); margin-bottom: 0.5rem;">Безопасно</h3>
+                <p style="color: var(--text-medium);">Ваши заметки защищены и видны только вам</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-body">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">💭</div>
+                <h3 style="color: var(--coral); margin-bottom: 0.5rem;">Просто</h3>
+                <p style="color: var(--text-medium);">Создавайте и управляйте заметками легко</p>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-body">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🌈</div>
+                <h3 style="color: var(--coral); margin-bottom: 0.5rem;">Красиво</h3>
+                <p style="color: var(--text-medium);">Приятный интерфейс для комфортной работы</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
